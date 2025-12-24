@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    background: radial-gradient(circle, #00111a, #000);
+    color: #fff;
+    font-family: "Microsoft YaHei";
+    overflow: hidden;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px gold;
+}
+
+#upload-area {
+    position: absolute;
+    top: 30%;
+    width: 100%;
+    text-align: center;
+    z-index: 10;
+}
+
+button {
+    background: linear-gradient(45deg, red, gold);
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    color: white;
+}
+
+#loading {
+    display: none;
+    position: absolute;
+    inset: 0;
+    background: black;
+    z-index: 20;
+    text-align: center;
+    padding-top: 20%;
+}
+
+.loader {
+    width: 80px;
+    height: 80px;
+    border: 8px solid #333;
+    border-top: 8px solid gold;
+    border-radius: 50%;
+    margin: auto;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
+
+#slideshow {
+    display: none;
+    position: absolute;
+    inset: 0;
+    text-align: center;
+    background: rgba(0,0,0,0.8);
+    z-index: 15;
+}
+
+#slideshow img {
+    max-width: 60%;
+    max-height: 60%;
+    margin-top: 10%;
+    box-shadow: 0 0 30px gold;
+    border-radius: 20px;
+}
